@@ -31,7 +31,7 @@ Two rovers explore an unknown indoor space without human steering and merge thei
 
 ## Earlier work
 
-- **Numerical integration package (C++):** three quadrature rules behind one interface, with adaptive accuracy control and batch processing
+- **[Numerical integration package (C++)] (https://github.com/bozhenyaa/Definite-Integral-Calculator.git):** three quadrature rules behind one interface, with adaptive accuracy control and batch processing
 - **Conference abstracts:** central bank digital currencies as a political tool (2025) and blockchain beyond cryptocurrency (2024)
 
 ## Skills
